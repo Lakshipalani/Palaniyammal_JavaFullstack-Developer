@@ -1,0 +1,236 @@
+body {
+  font-family: 'Segoe UI', sans-serif;
+  background-color: #0d1117;
+  color: #ffffff;
+}
+
+.navbar {
+  background-color: #0d1117 !important;
+}
+
+.nav-link {
+  color: #fff !important;
+}
+
+.nav-link:hover {
+  color: #00bfff !important;
+}
+
+.hero {
+  height: 100vh;
+  background-image: url("girls3.jpg"); 
+  
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  background-attachment: fixed;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+.highlight {
+  color: #00bfff;
+}
+.abt-text{
+  color: rgb(255, 255, 255);
+}
+.section {
+  height: 80vh;
+  background: linear-gradient(120deg, #ffffff, #001f3f);
+}
+
+.section-titlee {
+    color: #070606 !important;
+
+  text-align: center;
+  
+  margin-bottom: 40px;
+  font-weight: bold;
+}
+.abtpage{
+  position: relative;
+  top: 70px;
+}
+.abt{
+position: relative;
+  top: 25px;
+}
+/* Skill Boxes */
+.project-skill-box {
+  background: #111;
+  color: #00bfff;
+  padding: 25px;
+  font-size: 18px;
+  font-weight: 600;
+  border-radius: 10px;
+  text-align: center;
+  transition: 0.3s ease-in-out;
+  border-left: 4px solid #00bfff;
+}
+
+.project-skill-box:hover {
+  background: #000;
+  transform: translateY(-6px);
+  box-shadow: 0 8px 20px rgba(0, 191, 255, 0.4);
+}
+
+
+/* Project Section */
+.project-title {
+  color: #00bfff;
+  margin-bottom: 20px;
+  font-weight: 600;
+}
+
+.project-box {
+  background: #ffffff;
+  color: #000000;
+  margin: 10px;
+  padding: 15px;
+  border-radius: 8px;
+  transition: 0.3s;
+}
+
+.project-box:hover {
+  background: #00bfff;
+  color: #000;
+  transform: scale(1.05);
+}
+
+/* Background Image */
+.bg-certificate {
+  background-image: url("pro.avif"); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  position: relative;
+  padding: 100px 0;
+}
+
+/* Dark overlay for readability */
+.bg-certificate::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  z-index: 1;
+}
+
+/* Keep content above overlay */
+.bg-certificate .container {
+  position: relative;
+  z-index: 2;
+}
+
+/* Title */
+.section-title {
+  color: #00bfff;
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+/* Bullet list */
+.certificate-points {
+  list-style: none;
+  padding-left: 0;
+  max-width: 700px;
+  margin: auto;
+}
+
+.certificate-points li {
+  font-size: 15px;
+  font-weight: bolder;
+  box-shadow: inset;
+  padding: 14px 0;
+  color: #ffffff;
+  position: relative;
+  transition: 0.3s ease;
+}
+
+/* Custom bullet */
+.certificate-points li::before {
+  content: "✔";
+  color: #00bfff;
+  font-weight: bold;
+  margin-right: 10px;
+}
+
+/* Hover animation */
+.certificate-points li:hover {
+  transform: translateX(10px);
+  color: #00bfff;
+}
+
+
+.contact-form input,
+.contact-form textarea {
+  margin-bottom: 15px;
+  background: #1c1f26;
+  border: none;
+  color: white;
+}
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: #aaa;
+}
+
+.footer {
+  background: #000;
+  padding: 15px;
+  color: #aaa;
+}
+
+
+/* ===== ANIMATION BASE ===== */
+.animate {
+  opacity: 0;
+  transform: translateY(40px);
+  transition: all 0.8s ease-out;
+}
+
+.animate.show {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Slide animations */
+.slide-left {
+  transform: translateX(-50px);
+}
+
+.slide-right {
+  transform: translateX(50px);
+}
+
+.slide-left.show,
+.slide-right.show {
+  transform: translateX(0);
+}
+
+/* Zoom animation */
+.zoom-in {
+  transform: scale(0.8);
+}
+
+.zoom-in.show {
+  transform: scale(1);
+}
+
+/* Hover animation for cards */
+.project-box,
+.project-skill-box {
+  transition: all 0.3s ease;
+}
+
+.project-box:hover,
+.project-skill-box:hover {
+  transform: translateY(-8px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(0,0,0,0.15);
+}
+
+/* Section spacing animation */
+.section {
+  overflow: hidden;
+}
